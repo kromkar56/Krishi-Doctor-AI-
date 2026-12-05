@@ -1,0 +1,17 @@
+{
+  "name": "KrishiDoctor AI — Crop Disease Detection",
+  "short_name": "KrishiDoctor",
+  "description": "Detect possible crop diseases from leaf photos and understand practical prevention steps.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8FAF5",
+  "theme_color": "#14532D",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
