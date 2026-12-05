@@ -1,8 +1,0 @@
-User-agent: *
-Allow: /
-
-# Demonstration pages with personal, device-local content are not indexed.
-Disallow: /history
-Disallow: /diagnosis/
-
-Sitemap: https://krishidoctor.ai/sitemap.xml
